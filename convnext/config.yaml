@@ -1,0 +1,24 @@
+# ==========================================
+# CONFIG.YAML 配置文件
+# ==========================================
+
+paths:
+  csv_path: "./breast-level_annotations.csv"
+  img_dir: "./all_images"
+  save_dir: "./weights_final_yaml"
+  weight_path: "./weights/epoch_48_(best).pth"
+
+globals:
+  seed: 42
+  num_epochs: 50
+  batch_size: 8
+  accumulation_steps: 2
+  patience: 10
+
+model:
+  dropout_p: 0.3
+
+optimizer:
+  base_lr: 0.0001
+  step_lr: 0.00001
+  weight_decay: 0.05

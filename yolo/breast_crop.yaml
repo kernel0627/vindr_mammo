@@ -1,0 +1,7 @@
+# breast_crop.yaml
+path: ./images
+train: images/train
+val: images/val
+
+names:
+  0: breast_roi
